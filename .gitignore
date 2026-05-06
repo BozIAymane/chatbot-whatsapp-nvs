@@ -1,0 +1,20 @@
+# Environnement
+.venv/
+.env
+__pycache__/
+*.pyc
+
+# Base de donnees
+chroma_db/
+whatsapp_history.json
+
+# Donnees sensibles
+data/produits.json
+
+# Outils
+ngrok.exe
+*.zip
+
+# IDE
+.vscode/
+.idea/
