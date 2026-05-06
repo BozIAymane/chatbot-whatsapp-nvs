@@ -111,5 +111,7 @@ ngrok http 5000
 
 **Aymane Bozian**
 - LinkedIn : [aymane-bozian](https://www.linkedin.com/in/aymane-bozian/)
+- GitHub : [BozIAymane](https://github.com/BozIAymane)
+- Email : aymanebozian@gmail.com
 
 > Projet de Fin d'Etudes (PFE) — 2025/2026
